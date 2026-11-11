@@ -1,3 +1,14 @@
+> **CultureReset fork of the upstream project shown under "forked from" at the top of this page.** A marketplace listing of AI coding-agent plugins.
+>
+> - **Why it is here:** Saved for reference.
+> - **Does anything run from it:** No.
+> - **Changes:** The default branch has no CultureReset commits; it is upstream as of the last sync.
+> - **License:** see upstream; this fork does not change it. For updates and issues, use the upstream project.
+>
+> The upstream README follows unchanged.
+
+---
+
 # xAI Plugin Marketplace
 
 The official catalog of plugins for Grok Build. This repo is an index that points at plugin sources so Grok Build can browse, install, and update them.
